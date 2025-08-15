@@ -1,0 +1,7 @@
+uproot
+awkward
+vector
+numpy
+matplotlib
+jupyter
+pandas
